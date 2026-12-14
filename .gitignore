@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# MediaPipe models (downloaded, see README)
+models/*.task
+
+# Recorded movements
+data/*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Visual Studio
+.vs/
+*.user
+*.slnx
+*.pyproj
