@@ -82,6 +82,20 @@ python main.py
 
 Press q to quit (the video window must have focus).
 
+### 5. Install Ollama and the vision model
+
+The face description uses a local vision model through [Ollama](https://ollama.com).
+
+1. Download and install Ollama for your system.
+2. Pull the vision model (about 6 GB):
+
+   ```bash
+   ollama pull qwen3-vl:8b-instruct
+   ```
+
+A GPU with at least 8 GB of VRAM is recommended. To use another vision model, change `VISION_MODEL` in `main.py`.
+
+
 Project structure
 face-analysis/
 ├── data/                      # Measurements and logs (not tracked)
